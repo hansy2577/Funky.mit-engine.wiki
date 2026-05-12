@@ -1,14 +1,14 @@
-### Hello and Welcome to the Funky.mit-engine wiki!
+**hello and Welcome to the Funky.mit-engine wiki!**
 
-***
-
-# sommaire : 
+## sommaire : 
 
 [Installation]()
 
-[How use it]()
+[Started]()
+
+[Mods folder]()
 
 [script/function]()
 
-# other : 
+## other : 
 
