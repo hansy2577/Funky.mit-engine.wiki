@@ -26,3 +26,13 @@ more faster and more custom script/function
 
 code in a real programminf language this time, because scratch and turbowarp is to slow 
 so much change
+
+# F.A.Q :
+
+## what is the heck is **HPS engine**:
+
+the original engine script name i think.
+HPS sinified = **H** **P** roject **S** script **engine**
+
+**Funky.mit** : assets/theme etc..
+**HPS engine**: all script and folder
