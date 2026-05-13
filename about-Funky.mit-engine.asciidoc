@@ -7,16 +7,20 @@ it was made just for me because i wanna make my own engine
 ## all engine i code like F.M
 
 * **Funky.mit v1 | apha** , décember 2024 :
-the first time a make a notes reader engine but with a really slow notes generations 
+
+the first time a make a notes reader engine but with a really slow notes generations <br>
 -# 3 notes per sec xd
  
 * **Funky.mit v2 | bêta** , march 2025 :
+
 rework the engine notes speed, put and style the engine, make editor and more...
 
 * **Divert Funky | bêta** , september 2025 :
-a new start, this time i using [Turbowarp](https://turbowarp.org)
+
+a new start, this time i using [Turbowarp](https://turbowarp.org) <br>
 more faster and more custom script/function
 
 * **Funky.mit v3 | bêta / HPS engine ( current )** , mai 2026 :
-code in a real programminf language this time, because scratch and turbowarp is to slow
+
+code in a real programminf language this time, because scratch and turbowarp is to slow <br>
 so much change
