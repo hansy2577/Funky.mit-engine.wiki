@@ -1,7 +1,8 @@
-# PCa
+## PC
 
 For Install **Funky.mit egnine** in your pc
 you just have to download the exe ,**un-zip the .zip file** and **run the first .exe**.
-# Android
 
-For **Android**, you just have to download the APKand after run it.
+## Android
+
+For **Android**, you just have to download the APK and after run it !.
