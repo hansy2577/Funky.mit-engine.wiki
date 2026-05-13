@@ -5,4 +5,4 @@ you just have to download the exe ,**un-zip the .zip file** and **run the first 
 
 ## Android
 
-For **Android**, you just have to download the APK and after run it !.
+For **Android**, you just have to download the APK after **install it** ( if it work ) and run it.
