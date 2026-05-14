@@ -1,15 +1,13 @@
 # main
 
 **Funky.mit engine** or **HPS engine** was made originally in [scratch](https://scratch.mit.edu)
-> link here
 it was made just for me because i wanna make my own engine
 
 # all engine i code like F.M
 
 ## **Funky.mit v1 | apha** , décember 2024 :
 
-the first time a make a notes reader engine but with a really slow notes generations
-
+the first time a make a notes reader engine but with a really slow notes generations <br>
 -# 3 notes per sec xd
  
 ## **Funky.mit v2 | bêta** , march 2025 :
@@ -24,15 +22,15 @@ more faster and more custom script/function
 
 ## **Funky.mit v3 | bêta / HPS engine ( current )** , mai 2026 :
 
-code in a real programminf language this time, because scratch and turbowarp is to slow 
+code in a real programminf language this time, because scratch and turbowarp is to slow <br>
 so much change
 
 # F.A.Q :
 
 ## what is the heck is **HPS engine**:
 
-the original engine script name i think.
-HPS sinified = **H** **P** roject **S** script **engine**
+the original engine script name i think.<br>
+HPS sinified = **H** **P**roject **S**script **engine**<br><br>
 
 **Funky.mit** : assets/theme etc..
 **HPS engine**: all script and folder
