@@ -1,6 +1,6 @@
 # for make mods simple:
 
-for make simple `mods folder` you have to copie the template in :
+for make simple `mods folder` (if you used pysch engine) you have to copie the template in :
 ```
 /mods
   base-game
