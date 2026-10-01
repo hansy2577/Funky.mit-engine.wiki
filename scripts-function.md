@@ -1,4 +1,5 @@
 # custom ease
+## introduction
 for making custom anim in start with this simple scripts :] :
 work same with **lua**
 ```js
