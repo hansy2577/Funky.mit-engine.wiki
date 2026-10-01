@@ -1,5 +1,4 @@
-# scripts/function
-## custom ease
+# custom ease
 for making custom anim in start with this simple scripts :] :
 work same with **lua**
 ```js
@@ -9,7 +8,7 @@ working like that :
 ```
 makeLocalAnim(id, src, length, x, y, scale, putIn, speed, isloop, xdelay, ydelay, flip, paddingLength, otherCss)
 ```
-### others :
+## others :
 
 * for `putIn` : <br>
 you can put your element in: **GAME** , **GUI** or element with a id like :
