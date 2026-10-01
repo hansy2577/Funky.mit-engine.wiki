@@ -8,7 +8,7 @@
 
 * [Mods folder/modding]()
 
-* [script/function]()
+* [script/function](scripts function)
 
 * [source code]()
 
