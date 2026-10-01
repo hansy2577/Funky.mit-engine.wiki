@@ -4,13 +4,13 @@
 
 * [Installation](Installation)
 
-* [Started]()
+* [Started](Started)
 
 * [Mods folder/modding]()
 
 * [script/function](scripts-function)
 
-* [source code]()
+* [source code](source-code)
 
 ## other : 
 
