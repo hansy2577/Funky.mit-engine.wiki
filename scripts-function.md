@@ -20,7 +20,7 @@ you can put your element in: **GAME** , **GUI** or element with a id like :
 <br>
 
 * for `paddingLength` : <br>
-if is `true` your anim work like : ```myAnim000.png > myAnim0018.png```  <br>
+if is `true` your anim work like : ```myAnim0000.png > myAnim0018.png```  <br>
 if `false` your anim work like ```myAnim0.png > myAnim18.png```
 
 <br>
