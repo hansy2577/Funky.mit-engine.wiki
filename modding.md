@@ -3,7 +3,7 @@ the most minial notes speed is `0.35` ( really really slow ), i strongly not rec
 > risk to break notes scroll
 
 # FMS-engine 
-[note!](`FMS-engine` is a important part of funkin.mit engine, it work same like a game engine for the game.)
+`FMS-engine` is a important part of funkin.mit engine, it work same like a game engine for the game.<br><br><br>
 
 ## FMS-playAnim
 `FMS_playAnim()` can be used for play custom characters (dad, gf, bf) anim
