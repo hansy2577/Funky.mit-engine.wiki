@@ -21,8 +21,8 @@ more faster and more custom script/function
 
 * **Funky.mit v3 | bêta / HPS engine ( current )** , mai 2026 :
 
-code in a real programminf language this time, because scratch and turbowarp is to slow <br>
-so much change
+code in a real programming language this time, because scratch and turbowarp is to slow,<br>
+there so much change
 
 # F.A.Q :
 
