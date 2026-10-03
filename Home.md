@@ -6,7 +6,7 @@
 
 * [Started](Started)
 
-* [Mods folder/modding](mods-folder/modding)
+* [Mods folder/modding](modding)
 
 * [script/function](scripts-function)
 
