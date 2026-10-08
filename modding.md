@@ -24,6 +24,8 @@ the most minial notes speed is `0.35` ( really really slow ), i strongly not rec
 * steps(4, end)
 * steps(10, jump-both)
 
+more value [here !](https://andrewraycode.github.io/easing-utils/gh-pages/)
+
 ```js
 // you can use this for that    ex: "ease"
 // rotate the game
