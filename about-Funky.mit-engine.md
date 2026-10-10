@@ -36,13 +36,16 @@ used as:
 **HPS engine**: all script and folder
 
 > why i make F.M ? :
+
 for fun :] principaly and because i wanted a engine simple to modified, without compiling, easy to fork, really custom, a good community etc...
 
-> when you make F.M ?
+> when you make F.M ? :
+
 the current one ( in jS ) the June/august 2026, the old version...
 december 2024 ( yep ).
 
-> how many days i took for make the F.M of today ?
+> how many days i took for make the F.M of today ? :
+
 mmmh... 2 month i think, i started in june 2026.
 The original one ( make on scratch ) took 1 month or 0.5 xd.
 
