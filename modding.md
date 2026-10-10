@@ -3,7 +3,7 @@ the most minial notes speed is `0.35` ( really really slow ), i strongly not rec
 > risk to break notes scroll
 
 # characters/.FMC
-a FMC is the characters data where the animation/delay/scale even scripts are in ( just like characters.json if you know Pysch engine )
+a **.FMC** is the characters data where the animation/delay/scale even scripts are in ( just like **characters.json** if you know **Pysch engine** )
 
 composition :
 ```json
