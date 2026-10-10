@@ -35,4 +35,6 @@ HPS sinified = **H** **P**roject **S**script **engine**<br><br>
 **HPS engine**: all script and folder
 
 # the mascotte ?!? :
-the 
+<img width="300px" src="https://github.com/hansy2577/Funky.mit-engine/blob/main/arts/new%20finna%20arts.png">
+
+his names is **Fimnda**, pretty cute right x].
