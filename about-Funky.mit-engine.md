@@ -2,7 +2,7 @@
 **Funky.mit engine** or **HPS engine** was made originally in [scratch](https://scratch.mit.edu)
 it was made just for me because i wanna make my own engine
 ____
-### all engine i code like F.M :
+# all engine i code like F.M :
 
 * **Funky.mit v1 | apha** , décember 2024 :
 
