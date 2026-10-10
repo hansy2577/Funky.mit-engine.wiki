@@ -33,3 +33,6 @@ HPS sinified = **H** **P**roject **S**script **engine**<br><br>
 
 **Funky.mit** : assets/theme etc..
 **HPS engine**: all script and folder
+
+# the mascotte ?!? :
+the 
